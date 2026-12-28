@@ -1,0 +1,44 @@
+Composite License Notice for this repository (爆拆小屋)
+======================================================
+
+This repository is hosted privately and contains work under multiple open-source licenses.
+Nothing in this file removes or overrides the original licenses of third-party works.
+
+1. Original software and underlying game code (MIT License)
+   - Original project: WRECK IT! (https://github.com/TAN-Yiyang/Game-Anything/tree/feat/wreck-it/games/wreck-it)
+   - Copyright (c) 2026 TAN-Yiyang
+   - Copyright (c) 2026 Game-Anything contributors
+   - The original MIT License text is included verbatim in `3ef8788839c8594e56fe6dea11bb1290ec9f360804a042f2a441e3125d6f50d2/LICENSE`.
+
+   MIT License
+
+   Copyright (c) 2026 TAN-Yiyang
+   Copyright (c) 2026 Game-Anything contributors
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. Original artwork, site atlas, music, sound effects and cover art (CC BY 4.0)
+   - Credit: "WRECK IT!" by TAN-Yiyang (https://github.com/TAN-Yiyang/Game-Anything/tree/feat/wreck-it/games/wreck-it)
+   - License: Creative Commons Attribution 4.0 International
+   - License URI: https://creativecommons.org/licenses/by/4.0/
+   - License text reference: https://creativecommons.org/licenses/by/4.0/legalcode
+   - Indication of changes: adapted for Douyin Interest Card (Chinese branding "爆拆小屋", workplace-catharsis theme, tap-based card gameplay, host SDK rendering/audio/storage adapters, performance optimization, balance and progression additions). Attribution and modification notices are also displayed in the in-game "About / 版权说明" page.
+
+3. Third-party libraries and fonts
+   - Retain their own licenses as listed in THIRD_PARTY_NOTICES.md and the license texts under `3ef8788839c8594e56fe6dea11bb1290ec9f360804a042f2a441e3125d6f50d2/game/vendor/`.

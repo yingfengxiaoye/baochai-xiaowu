@@ -1,0 +1,6 @@
+research-cache/
+.github-release-stage/
+qa-reports/chrome-prof-*/
+node_modules/
+.tmp/
+*.log

@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-28T17:54:37.386Z",
+  "entryPath": "/index.html",
+  "rendererMode": "default",
+  "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "readyWallMs": 1614,
+  "readyPerfMs": 1607,
+  "resources": {
+    "count": 28,
+    "totalTransferKB": 5261,
+    "maxDurMs": 44,
+    "slowest": [
+      {
+        "name": "menu-art.js",
+        "ms": 44,
+        "kb": 13
+      },
+      {
+        "name": "icons.js",
+        "ms": 44,
+        "kb": 8
+      },
+      {
+        "name": "tool-art.js",
+        "ms": 43,
+        "kb": 19
+      },
+      {
+        "name": "rapier.js",
+        "ms": 43,
+        "kb": 2187
+      },
+      {
+        "name": "audio.js",
+        "ms": 42,
+        "kb": 5
+      }
+    ]
+  },
+  "introOpen": true,
+  "screenAfterStart": "play",
+  "hitAt": {
+    "x": 890,
+    "y": 340,
+    "phase": "fall",
+    "score": "本局金币\n3,950\n最佳\n0"
+  },
+  "playState": {
+    "screen": "play",
+    "phase": "lost",
+    "score": "",
+    "goals": ""
+  },
+  "measuredFps": 60,
+  "screenshots": [
+    "F:\\ocra\\爆拆\\qa-reports\\baseline-gpu-home.png",
+    "F:\\ocra\\爆拆\\qa-reports\\baseline-gpu-play.png"
+  ],
+  "errors": [],
+  "errorCount": 0
+}
