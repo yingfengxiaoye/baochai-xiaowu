@@ -26,6 +26,8 @@ const initMode = hasFlag('--init')
 const version = getOpt('--version')
 const dryRun = hasFlag('--dry-run')
 const createGhRelease = hasFlag('--gh-release')
+const notesFileOpt = getOpt('--notes-file')
+const titleOpt = getOpt('--title')
 
 if ((!initMode && !version) || (initMode && version)) {
   throw new Error('Specify exactly one of --init or --version vX.Y.Z')
@@ -63,7 +65,7 @@ const excludedFiles = (name) =>
   name === '.env' || (name.startsWith('.env.') && name !== '.env.example') ||
   name === '.skill_token' || name === '.bash_history' || name === '.Xauthority' ||
   name.endsWith('.log') || name.endsWith('.remote') || name.endsWith('.swp') || name.endsWith('.swo') ||
-  name.startsWith('chrome-prof-')
+  name.startsWith('chrome-')
 
 const binaryExts = new Set(['.png', '.webp', '.jpg', '.jpeg', '.gif', '.mp3', '.wav', '.ogg', '.woff2', '.ttf', '.wasm', '.zip', '.gz'])
 const secretPatterns = [
@@ -140,7 +142,7 @@ if (remoteHeadOut) {
 
 const hexDir = fs.readdirSync(root).find((d) => /^[0-9a-f]{32,}$/i.test(d) && fs.statSync(path.join(root, d)).isDirectory())
 const whitelist = [
-  'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', '.gitignore', '.gitattributes',
+  'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CHANGELOG.md', '.gitignore', '.gitattributes',
   hexDir, 'planning', 'tools', 'qa-reports',
 ].filter(Boolean)
 if (fs.existsSync(path.join(root, 'card-project'))) whitelist.push('card-project')
@@ -151,7 +153,9 @@ for (const rel of whitelist) {
 }
 
 const label = initMode ? 'initial-baseline' : version
-const notes = getOpt('--notes') || ''
+const resolvedNotesFile = notesFileOpt ? path.resolve(root, notesFileOpt) : null
+const fullNotes = resolvedNotesFile ? fs.readFileSync(resolvedNotesFile, 'utf8') : (getOpt('--notes') || '')
+const notes = getOpt('--notes') || (fullNotes ? fullNotes.split(/\r?\n/).find((l) => l.trim())?.trim() || '' : '')
 const sourceCommit = git(root, 'rev-parse', 'HEAD')
 fs.writeFileSync(path.join(stage, 'RELEASE-MANIFEST.json'), JSON.stringify({
   label,
@@ -194,7 +198,10 @@ const verifyInfo = ghJson('repo', 'view', repoFull, '--json', 'nameWithOwner,vis
 if (!verifyInfo.isPrivate) throw new Error('CRITICAL: Repository visibility is no longer PRIVATE after push!')
 
 if (createGhRelease && version) {
-  execFileSync('gh', ['release', 'create', version, '--repo', repoFull, '--title', `${version} 正式版`, '--notes', notes || `正式版本 ${version}`], { stdio: 'inherit' })
+  const ghArgs = ['release', 'create', version, '--repo', repoFull, '--title', titleOpt || `${version} 正式版`]
+  if (resolvedNotesFile) ghArgs.push('--notes-file', resolvedNotesFile)
+  else ghArgs.push('--notes', notes || `正式版本 ${version}`)
+  execFileSync('gh', ghArgs, { stdio: 'inherit' })
 }
 
 console.log(JSON.stringify({

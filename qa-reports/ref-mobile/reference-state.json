@@ -1,0 +1,136 @@
+{
+  "timestamp": "2026-12-28T19:32:18.131Z",
+  "viewport": "390x844 DPR2 mobile touch",
+  "buttonsOverview": [
+    {
+      "id": "pause",
+      "text": "",
+      "title": "暂停 (Esc)",
+      "cls": "",
+      "rect": {
+        "x": 344,
+        "y": 11,
+        "w": 37,
+        "h": 36
+      }
+    },
+    {
+      "id": "level",
+      "text": "实验室",
+      "title": "切换建筑",
+      "cls": "",
+      "rect": {
+        "x": 9,
+        "y": 11,
+        "w": 207,
+        "h": 41
+      }
+    },
+    {
+      "id": "gravity",
+      "text": "×1",
+      "title": "重力 ×1",
+      "cls": "gameKey",
+      "rect": {
+        "x": 55,
+        "y": 61,
+        "w": 52,
+        "h": 47
+      }
+    },
+    {
+      "id": "speed",
+      "text": "×1",
+      "title": "速度 ×1",
+      "cls": "gameKey",
+      "rect": {
+        "x": 117,
+        "y": 61,
+        "w": 52,
+        "h": 47
+      }
+    },
+    {
+      "id": "overview",
+      "text": "",
+      "title": "全景",
+      "cls": "gameKey",
+      "rect": {
+        "x": 142,
+        "y": 780,
+        "w": 52,
+        "h": 48
+      }
+    },
+    {
+      "id": "follow",
+      "text": "",
+      "title": "操控阿柱",
+      "cls": "gameKey",
+      "rect": {
+        "x": 196,
+        "y": 780,
+        "w": 52,
+        "h": 48
+      }
+    },
+    {
+      "id": "undo",
+      "text": "",
+      "title": "撤回",
+      "cls": "gameKey",
+      "rect": {
+        "x": 9,
+        "y": 780,
+        "w": 52,
+        "h": 48
+      }
+    },
+    {
+      "id": "restart",
+      "text": "",
+      "title": "重来",
+      "cls": "gameKey",
+      "rect": {
+        "x": 66,
+        "y": 780,
+        "w": 52,
+        "h": 48
+      }
+    },
+    {
+      "id": "view",
+      "text": "",
+      "title": "结构透视",
+      "cls": "gameKey",
+      "rect": {
+        "x": 272,
+        "y": 780,
+        "w": 52,
+        "h": 48
+      }
+    },
+    {
+      "id": "finish",
+      "text": "",
+      "title": "震一下",
+      "cls": "gameKey",
+      "rect": {
+        "x": 329,
+        "y": 780,
+        "w": 52,
+        "h": 48
+      }
+    }
+  ],
+  "labControls": [],
+  "state": {
+    "screen": "play",
+    "phase": "idle",
+    "score": "已拆除\n1\n破坏率\n0.6%",
+    "mission": "实验室\n×1\n×1\n1 连破",
+    "prompt": "藤编凳"
+  },
+  "errors": [],
+  "screenshotsDir": "F:\\ocra\\爆拆\\qa-reports\\ref-mobile"
+}

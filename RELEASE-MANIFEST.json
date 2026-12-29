@@ -1,8 +1,8 @@
 {
-  "label": "initial-baseline",
-  "channel": "initial-baseline",
-  "createdAt": "2026-12-28T18:18:05.828Z",
-  "sourceLocalCommit": "d700425705875caf8935b88404840054ccd35d45",
-  "notes": "",
+  "label": "v1.0.0",
+  "channel": "formal-release",
+  "createdAt": "2026-12-29T11:40:59.265Z",
+  "sourceLocalCommit": "6eb47fe0f27793ef819368142d53fdff5518f910",
+  "notes": "V1.0.0 正式上线版（《砸砸看》· 拆楼闯关）",
   "originalWork": "WRECK IT! by TAN-Yiyang (MIT code / CC BY 4.0 artwork & music)"
 }

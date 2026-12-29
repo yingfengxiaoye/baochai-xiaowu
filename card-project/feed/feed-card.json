@@ -1,0 +1,25 @@
+{
+  "AppID": "tt94b3e20e0aff00bf01",
+  "CardAppID": "ttf4bd82006af160b722",
+  "PlanName": "砸砸看 - 拆楼闯关投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7724421581413419802_ext/imagex-q75/4722a333b553.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7703969601052379938_ext/a1a7e4139985.mp3",
+  "Button": "进入闯关",
+  "RecommendReasonPrefix": "拆楼",
+  "RecommendReasonSuffix": "闯关",
+  "PrimaryColor": "#146b5e",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://www.iesdouyin.com/share/microapp/?token=RTI2MjgyOUNFOTFENzZqdm9tcGpp&share_channel=copy"
+    }
+  ],
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "continue",
+    "bgm_ducking_volume": 0.2
+  }
+}

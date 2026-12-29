@@ -1,0 +1,1 @@
+export default {"switchBgUrl":"https://lf-aihub.douyinpic.com/obj/developer/card_7724421581413419802_ext/imagex-q75/bbc7cf0d0185.png","introEmblemUrl":"https://lf-aihub.douyinpic.com/obj/developer/card_7724421581413419802_ext/imagex-q75/30ad1d73ada5.png"}

@@ -1,0 +1,211 @@
+[
+  {
+    "label": "initial",
+    "phase": "idle",
+    "count": 0,
+    "damage": 0,
+    "score": 0,
+    "out": []
+  },
+  {
+    "label": "2 #1",
+    "phase": "idle",
+    "count": 0,
+    "damage": 0,
+    "score": 0,
+    "out": []
+  },
+  {
+    "label": "2 #2",
+    "phase": "idle",
+    "count": 0,
+    "damage": 0,
+    "score": 0,
+    "out": []
+  },
+  {
+    "label": "2 #3",
+    "phase": "idle",
+    "count": 1,
+    "damage": 0.6369426751592356,
+    "score": 100,
+    "out": [
+      2
+    ]
+  },
+  {
+    "label": "3 #1",
+    "phase": "idle",
+    "count": 1,
+    "damage": 0.6369426751592356,
+    "score": 100,
+    "out": [
+      2
+    ]
+  },
+  {
+    "label": "3 #2",
+    "phase": "idle",
+    "count": 1,
+    "damage": 0.6369426751592356,
+    "score": 100,
+    "out": [
+      2
+    ]
+  },
+  {
+    "label": "3 #3",
+    "phase": "idle",
+    "count": 2,
+    "damage": 1.2738853503184713,
+    "score": 250,
+    "out": [
+      2,
+      3
+    ]
+  },
+  {
+    "label": "4 #1",
+    "phase": "idle",
+    "count": 2,
+    "damage": 1.2738853503184713,
+    "score": 250,
+    "out": [
+      2,
+      3
+    ]
+  },
+  {
+    "label": "4 #2",
+    "phase": "idle",
+    "count": 2,
+    "damage": 1.2738853503184713,
+    "score": 250,
+    "out": [
+      2,
+      3
+    ]
+  },
+  {
+    "label": "4 #3",
+    "phase": "idle",
+    "count": 3,
+    "damage": 1.910828025477707,
+    "score": 450,
+    "out": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "label": "9 #1",
+    "phase": "idle",
+    "count": 9,
+    "damage": 5.732484076433121,
+    "score": 1425,
+    "out": [
+      2,
+      3,
+      4,
+      9,
+      13,
+      154,
+      191,
+      11,
+      131
+    ]
+  },
+  {
+    "label": "6 #1",
+    "phase": "idle",
+    "count": 9,
+    "damage": 5.732484076433121,
+    "score": 1425,
+    "out": [
+      2,
+      3,
+      4,
+      9,
+      13,
+      154,
+      191,
+      11,
+      131
+    ]
+  },
+  {
+    "label": "6 #2",
+    "phase": "idle",
+    "count": 9,
+    "damage": 5.732484076433121,
+    "score": 1425,
+    "out": [
+      2,
+      3,
+      4,
+      9,
+      13,
+      154,
+      191,
+      11,
+      131
+    ]
+  },
+  {
+    "label": "6 #3",
+    "phase": "idle",
+    "count": 10,
+    "damage": 6.369426751592357,
+    "score": 1825,
+    "out": [
+      2,
+      3,
+      4,
+      9,
+      13,
+      154,
+      191,
+      11,
+      131,
+      6
+    ]
+  },
+  {
+    "label": "settled",
+    "phase": "idle",
+    "count": 10,
+    "damage": 8.280254777070065,
+    "score": 1825,
+    "out": [
+      2,
+      3,
+      4,
+      9,
+      13,
+      154,
+      191,
+      11,
+      131,
+      6
+    ]
+  },
+  {
+    "label": "undo",
+    "phase": "idle",
+    "count": 9,
+    "damage": 5.732484076433121,
+    "score": 1425,
+    "out": [
+      2,
+      3,
+      4,
+      9,
+      13,
+      154,
+      191,
+      11,
+      131
+    ]
+  }
+]

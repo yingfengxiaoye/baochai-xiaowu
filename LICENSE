@@ -42,3 +42,10 @@ Nothing in this file removes or overrides the original licenses of third-party w
 
 3. Third-party libraries and fonts
    - Retain their own licenses as listed in THIRD_PARTY_NOTICES.md and the license texts under `3ef8788839c8594e56fe6dea11bb1290ec9f360804a042f2a441e3125d6f50d2/game/vendor/`.
+
+
+4. Derivative work additions and packaged V1.0.0 release (《砸砸看》 / baochai-xiaowu)
+   - Scope: this section applies solely to the derivative adaptations, Douyin Interest Card platform integration, mobile UI/UX refactoring, copy, and packaged V1.0.0 release authored in this repository by the repository owner (yingfengxiaoye).
+   - Non-commercial & permission notice: the derivative additions and packaged V1.0.0 release may NOT be reposted or redistributed without prior permission and may NOT be used for any commercial purposes.
+   - Free non-commercial permission: if you wish to repost or use this derivative version for non-commercial purposes, please contact the repository owner (yingfengxiaoye) to request free permission.
+   - Upstream precedence: nothing in this section removes, overrides, or restricts any rights granted under the upstream MIT License (Section 1), Creative Commons Attribution 4.0 International License (Section 2), or third-party licenses (Section 3) for original upstream materials.

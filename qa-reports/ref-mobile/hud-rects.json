@@ -1,0 +1,1967 @@
+{
+  "introMetrics": {
+    "#intro": {
+      "x": 18,
+      "y": 290,
+      "w": 354,
+      "h": 263.9,
+      "fs": "15px",
+      "color": "rgb(35, 54, 61)",
+      "bg": "linear-gradient(115deg, rgb(255, 253, 242), rgb(255, 239, 204))",
+      "br": "26px"
+    },
+    "#intro .canopy": {
+      "x": 18,
+      "y": 290,
+      "w": 354,
+      "h": 34.6,
+      "fs": "15px",
+      "color": "rgb(35, 54, 61)",
+      "bg": "linear-gradient(rgba(255, 255, 255, 0.267), rgba(0, 0, 0, 0) 47%, rgba(131, 53, ",
+      "br": "0px"
+    },
+    "#intro h2": {
+      "x": 37.5,
+      "y": 337.3,
+      "w": 315,
+      "h": 56,
+      "fs": "28.35px",
+      "color": "rgb(20, 92, 85)",
+      "bg": "none",
+      "br": "0px"
+    },
+    "#introTitle": {
+      "x": 175.1,
+      "y": 347.5,
+      "w": 118.5,
+      "h": 35.4,
+      "fs": "28.35px",
+      "color": "rgb(20, 92, 85)",
+      "bg": "none",
+      "br": "0px"
+    },
+    "#introGoal": {
+      "x": 37.5,
+      "y": 402.7,
+      "w": 315,
+      "h": 25.8,
+      "fs": "17.1675px",
+      "color": "rgb(35, 54, 61)",
+      "bg": "none",
+      "br": "0px"
+    },
+    "#introTip": {
+      "x": 37.5,
+      "y": 434.7,
+      "w": 315,
+      "h": 23.2,
+      "fs": "15.435px",
+      "color": "rgb(119, 96, 66)",
+      "bg": "none",
+      "br": "0px"
+    },
+    "#confirmIntro": {
+      "x": 62.7,
+      "y": 475.2,
+      "w": 264.6,
+      "h": 58.8,
+      "fs": "22.995px",
+      "color": "rgb(255, 251, 234)",
+      "bg": "none",
+      "br": "0px"
+    }
+  },
+  "beforeHit": {
+    "bodyClass": "",
+    "screen": "play",
+    "missionHtml": "\n  <button id=\"level\" title=\"切换建筑\">\n    <i class=\"piece\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\">\n    <g transform=\"rotate(-9 32 34)\" stroke-linejoin=\"round\">\n      <path fill=\"#ab5c2c\" stroke=\"#ab5c2c\" stroke-width=\"4\" d=\"M5 26 22 19 40 26 58 19V53L40 60 22 54 5 60Z\"></path>\n      <path fill=\"#fff0b1\" stroke=\"#fff2bf\" stroke-width=\"4\" d=\"M5 23 22 16 40 23 58 16V49L40 56 22 50 5 56Z\"></path>\n      <path fill=\"#91ce8a\" d=\"M6 24 22 18V48L6 54Zm34 1 17-7v30l-17 6Z\"></path>\n      <path fill=\"#dbb868\" d=\"M22 18 40 25V54L22 48Z\"></path>\n      <path fill=\"#ffdc7b\" d=\"m22 18 18 7v29l-18-6Z\" opacity=\".64\"></path>\n      <path fill=\"none\" stroke=\"#fffbce\" stroke-width=\"5\" d=\"m5 31 17 2 18 13 17-15M14 33l-4 20m32-10 12 6\"></path>\n      <path fill=\"#4bb2bd\" d=\"M5 46 22 39 40 49V54L22 44 5 52Z\"></path>\n    </g>\n    <ellipse cx=\"33\" cy=\"42\" rx=\"10\" ry=\"3.5\" fill=\"#824627\" opacity=\".47\"></ellipse>\n    <path fill=\"#97321c\" d=\"M33 44Q16 28 16 18a17 17 0 1 1 34 0q0 10-17 26\"></path>\n    <path fill=\"#f7592d\" d=\"M32 40Q16 26 16 17a16 16 0 1 1 32 0q0 9-16 23\"></path>\n    <path fill=\"none\" stroke=\"#ffab5e\" stroke-width=\"3.5\" stroke-linecap=\"round\" d=\"M20 14Q23 5 33 5\"></path>\n    <circle cx=\"32\" cy=\"18\" r=\"7.8\" fill=\"#be401e\"></circle><circle cx=\"32\" cy=\"16\" r=\"7\" fill=\"#fff8ce\"></circle></svg></i>\n    <span class=\"place\"><span id=\"tag\"></span><strong id=\"title\">实验室</strong></span>\n    <i><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9l7 7 7-7\"></path></svg></i>\n  </button>\n  <div id=\"goals\"><button id=\"gravity\" class=\"gameKey\" aria-label=\"重力 ×1\">\n    <span class=\"keyArt\"><svg viewBox=\"0 0 88 80\" aria-hidden=\"true\" focusable=\"false\">\n    \n  <path fill=\"var(--foot)\" d=\"M4 32Q4 19 18 18H70Q84 19 84 32L85 58Q85 71 71 74Q44 79 17 74Q3 71 3 58Z\"></path>\n  <path fill=\"var(--side)\" d=\"M4 25H84L85 54Q85 68 70 70Q44 75 18 70Q3 68 3 54Z\"></path>\n  <path fill=\"var(--rim)\" d=\"M4 26Q4 15 18 14Q44 10 70 14Q84 15 84 26V51Q84 63 71 66Q44 70 17 66Q4 63 4 51Z\"></path>\n  <path fill=\"var(--cap)\" d=\"M6 27Q6 17 19 16Q44 12 69 16Q82 17 82 27V49Q82 60 70 62Q44 66 18 62Q6 60 6 49Z\"></path>\n  <path fill=\"#fff\" opacity=\".25\" d=\"M7 41V27Q7 17 19 16Q44 12 69 16Q80 17 81 25Q44 22 7 41Z\"></path>\n  <path fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".65\" d=\"M10 28Q10 20 19 20l9-1\"></path>\n  <path fill=\"#fff\" opacity=\".32\" d=\"M8 64l4 2v6l-4-2Zm68 2 4-2v6l-4 2Z\"></path>\n  <ellipse cx=\"44\" cy=\"55\" rx=\"25\" ry=\"5.5\" fill=\"var(--shade)\" opacity=\".24\"></ellipse>\n  <g class=\"indicator\"><rect x=\"33\" y=\"65\" rx=\"3\" width=\"22\" height=\"6\" fill=\"#094c46\"></rect>\n  <rect x=\"35\" y=\"65\" rx=\"2\" width=\"18\" height=\"4\" fill=\"#ffcf48\"></rect><path stroke=\"#fff3a4\" stroke-linecap=\"round\" d=\"M38 66h11\"></path></g><g class=\"miniTool\">\n  <path fill=\"#974c27\" d=\"M13 14 30 4 48 13V34L31 44 13 34Z\"></path>\n  <path fill=\"#f09c43\" d=\"M13 13 31 22V41L13 32Z\"></path><path fill=\"#ffdb82\" d=\"M13 13 30 3 48 12 31 22Z\"></path>\n  <path fill=\"none\" d=\"M17 18v11l10 6V23Z\" stroke=\"#bd682e\" stroke-width=\"2\"></path>\n  <path fill=\"#0d574e\" d=\"M55 6h12v23h10L61 46 45 29h10Z\"></path>\n  <path fill=\"#22ae92\" d=\"M55 3h12v22h10L61 41 45 25h10Z\"></path>\n  <path fill=\"#83e4bb\" d=\"M55 3h5v26h-9l-6-4h10Z\"></path>\n  <rect x=\"15\" y=\"48\" width=\"59\" height=\"6\" rx=\"3\" fill=\"#176a66\"></rect></g>\n  </svg></span><b class=\"multiplier\"> ×1</b>\n  </button><button id=\"speed\" class=\"gameKey\" aria-label=\"速度 ×1\">\n    <span class=\"keyArt\"><svg viewBox=\"0 0 88 80\" aria-hidden=\"true\" focusable=\"false\">\n    \n  <path fill=\"var(--foot)\" d=\"M4 32Q4 19 18 18H70Q84 19 84 32L85 58Q85 71 71 74Q44 79 17 74Q3 71 3 58Z\"></path>\n  <path fill=\"var(--side)\" d=\"M4 25H84L85 54Q85 68 70 70Q44 75 18 70Q3 68 3 54Z\"></path>\n  <path fill=\"var(--rim)\" d=\"M4 26Q4 15 18 14Q44 10 70 14Q84 15 84 26V51Q84 63 71 66Q44 70 17 66Q4 63 4 51Z\"></path>\n  <path fill=\"var(--cap)\" d=\"M6 27Q6 17 19 16Q44 12 69 16Q82 17 82 27V49Q82 60 70 62Q44 66 18",
+    "scoreHtml": "<div class=\"tally\"><i class=\"piece\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\">\n    <path fill=\"#943f23\" d=\"M4 43 35 33 60 42v11L27 61 4 54Z\"></path>\n    <path fill=\"#f57c38\" d=\"m4 42 22 4 34-5v10l-34 7-22-7Z\"></path>\n    <path fill=\"#ffc274\" d=\"M4 42 33 32 60 41 26 48Z\"></path>\n    <path fill=\"#bb4820\" d=\"m26 48 34-7v10l-34 7Z\"></path>\n    <g transform=\"rotate(-40 30 28)\">\n      <rect x=\"25\" y=\"10\" width=\"12\" height=\"51\" rx=\"4\" fill=\"#854322\"></rect>\n      <rect x=\"26\" y=\"15\" width=\"8\" height=\"43\" rx=\"3\" fill=\"#ffbc4c\"></rect>\n      <rect x=\"8\" y=\"9\" width=\"46\" height=\"24\" rx=\"3\" fill=\"#243d49\"></rect>\n      <path fill=\"#608d96\" d=\"M10 9h42v16H10Z\"></path>\n      <path fill=\"#d5eee9\" d=\"M8 8h9v23H8Zm37 0h9v23h-9Z\"></path>\n      <path fill=\"#85a8ac\" d=\"M8 25h9v6H8Zm37 0h9v6h-9Z\"></path>\n    </g>\n    <path fill=\"#ffdb47\" d=\"m43 32 7-15 6 5Zm5 2 12-6 2 6Z\"></path></svg></i><span class=\"hudLabel\">已拆除</span><strong>0</strong></div><small><span class=\"hudLabel\">破坏率 </span><span class=\"damageMeter\" aria-hidden=\"true\"><span style=\"width:0\"></span></span>0%</small>",
+    "comboHtml": "\n    <div class=\"powerCells\" aria-hidden=\"true\"><u></u><u></u><u></u></div>\n    <strong hidden=\"\">0 连破</strong><b>连破 3 件 · 一锤砸一片</b><span><i style=\"transform: scaleX(0);\"></i></span>\n  ",
+    "comboOuter": "<div id=\"combo\" data-charge=\"0\">\n    <div class=\"powerCells\" aria-hidden=\"true\"><u></u><u></u><u></u></div>\n    <strong hidden=\"\">0 连破</strong><b>连破 3 件 · 一锤砸一片</b><span><i style=\"transform: scaleX(0);\"></i></span>\n  </div>",
+    "#mission": [
+      {
+        "x": 9,
+        "y": 11,
+        "w": 206.7,
+        "h": 130.3,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "16px",
+        "pad": "0px 9px 9px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "实验室\n×1\n×1"
+      }
+    ],
+    "#level": [
+      {
+        "x": 9,
+        "y": 11,
+        "w": 206.7,
+        "h": 41,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "15px 15px 10px 10px",
+        "pad": "0px 8px 0px 0px",
+        "gap": "6px",
+        "margin": "0px -9px 9px",
+        "text": "实验室"
+      }
+    ],
+    "#level .place": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 45,
+        "h": 18,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "0px",
+        "margin": "0px",
+        "text": "实验室"
+      }
+    ],
+    "#tag": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 0,
+        "h": 0,
+        "hidden": false,
+        "display": "block",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(255, 225, 138)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#title": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 45,
+        "h": 18,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "850",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "实验室"
+      }
+    ],
+    "#level i:last-child": [
+      {
+        "x": 187.7,
+        "y": 22.3,
+        "w": 20,
+        "h": 18.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(136, 72, 31)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "36%",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px 0px 0px 83.6875px",
+        "text": ""
+      }
+    ],
+    "#goals": [
+      {
+        "x": 18,
+        "y": 61,
+        "w": 188.7,
+        "h": 47.3,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4px 10px",
+        "margin": "0px",
+        "text": "×1\n×1"
+      }
+    ],
+    "#goals button": [
+      {
+        "x": 55.3,
+        "y": 61,
+        "w": 52,
+        "h": 47.3,
+        "hidden": false,
+        "display": "grid",
+        "fs": "11px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "26%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": "×1"
+      },
+      {
+        "x": 117.3,
+        "y": 61,
+        "w": 52,
+        "h": 47.3,
+        "hidden": false,
+        "display": "grid",
+        "fs": "11px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "26%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": "×1"
+      }
+    ],
+    "#combo": [
+      {
+        "x": 18,
+        "y": 115.3,
+        "w": 188.7,
+        "h": 17,
+        "hidden": false,
+        "display": "flex",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4px",
+        "margin": "7px 0px 0px",
+        "text": ""
+      }
+    ],
+    "#combo .powerCells": [
+      {
+        "x": 32,
+        "y": 119.3,
+        "w": 153.7,
+        "h": 9,
+        "hidden": false,
+        "display": "flex",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "3px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#combo strong": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "11.2px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px 0px 0px 4px",
+        "text": "0 连破"
+      }
+    ],
+    "#combo b": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "650",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "连破 3 件 · 一锤砸一片"
+      }
+    ],
+    "#combo span": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgb(235, 214, 176)",
+        "radius": "9px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#stability": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(17, 100, 78)",
+        "bg": "rgb(226, 244, 232)",
+        "radius": "12px",
+        "pad": "6px 10px",
+        "gap": "7px",
+        "margin": "5px 0px 0px",
+        "text": ""
+      }
+    ],
+    "#points": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 59.1,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "已拆除\n0\n破坏率\n0%"
+      }
+    ],
+    "#score": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 59.1,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "16px",
+        "pad": "0px 0px 5px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "已拆除\n0\n破坏率\n0%"
+      }
+    ],
+    "#score .tally": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 32,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "15px 15px 9px 9px",
+        "pad": "0px 8px 0px 0px",
+        "gap": "6px",
+        "margin": "0px 0px 6px",
+        "text": "已拆除\n0"
+      }
+    ],
+    "#score small": [
+      {
+        "x": 293,
+        "y": 98,
+        "w": 80,
+        "h": 16.1,
+        "hidden": false,
+        "display": "flex",
+        "fs": "13px",
+        "fw": "800",
+        "color": "rgb(117, 83, 49)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "5px",
+        "margin": "0px 8px",
+        "text": "破坏率\n0%"
+      }
+    ],
+    "#pause": [
+      {
+        "x": 344,
+        "y": 11,
+        "w": 37,
+        "h": 36,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#cameraBar": [
+      {
+        "x": 141.8,
+        "y": 780.5,
+        "w": 106.5,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "2px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#overview": [
+      {
+        "x": 141.8,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#follow": [
+      {
+        "x": 196,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "footer": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 372,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "footer .actions": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 108.8,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4.29px",
+        "margin": "0px",
+        "text": ""
+      },
+      {
+        "x": 272.2,
+        "y": 780.5,
+        "w": 108.8,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4.29px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#undo": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#restart": [
+      {
+        "x": 65.5,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#view": [
+      {
+        "x": 272.2,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#finish": [
+      {
+        "x": 328.8,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "13.065px",
+        "fw": "660",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "4px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#mega": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#prompt": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#plus": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "24px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ]
+  },
+  "duringStrike": {
+    "bodyClass": "",
+    "screen": "play",
+    "missionHtml": "\n  <button id=\"level\" title=\"切换建筑\">\n    <i class=\"piece\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\">\n    <g transform=\"rotate(-9 32 34)\" stroke-linejoin=\"round\">\n      <path fill=\"#ab5c2c\" stroke=\"#ab5c2c\" stroke-width=\"4\" d=\"M5 26 22 19 40 26 58 19V53L40 60 22 54 5 60Z\"></path>\n      <path fill=\"#fff0b1\" stroke=\"#fff2bf\" stroke-width=\"4\" d=\"M5 23 22 16 40 23 58 16V49L40 56 22 50 5 56Z\"></path>\n      <path fill=\"#91ce8a\" d=\"M6 24 22 18V48L6 54Zm34 1 17-7v30l-17 6Z\"></path>\n      <path fill=\"#dbb868\" d=\"M22 18 40 25V54L22 48Z\"></path>\n      <path fill=\"#ffdc7b\" d=\"m22 18 18 7v29l-18-6Z\" opacity=\".64\"></path>\n      <path fill=\"none\" stroke=\"#fffbce\" stroke-width=\"5\" d=\"m5 31 17 2 18 13 17-15M14 33l-4 20m32-10 12 6\"></path>\n      <path fill=\"#4bb2bd\" d=\"M5 46 22 39 40 49V54L22 44 5 52Z\"></path>\n    </g>\n    <ellipse cx=\"33\" cy=\"42\" rx=\"10\" ry=\"3.5\" fill=\"#824627\" opacity=\".47\"></ellipse>\n    <path fill=\"#97321c\" d=\"M33 44Q16 28 16 18a17 17 0 1 1 34 0q0 10-17 26\"></path>\n    <path fill=\"#f7592d\" d=\"M32 40Q16 26 16 17a16 16 0 1 1 32 0q0 9-16 23\"></path>\n    <path fill=\"none\" stroke=\"#ffab5e\" stroke-width=\"3.5\" stroke-linecap=\"round\" d=\"M20 14Q23 5 33 5\"></path>\n    <circle cx=\"32\" cy=\"18\" r=\"7.8\" fill=\"#be401e\"></circle><circle cx=\"32\" cy=\"16\" r=\"7\" fill=\"#fff8ce\"></circle></svg></i>\n    <span class=\"place\"><span id=\"tag\"></span><strong id=\"title\">实验室</strong></span>\n    <i><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9l7 7 7-7\"></path></svg></i>\n  </button>\n  <div id=\"goals\"><button id=\"gravity\" class=\"gameKey\" aria-label=\"重力 ×1\">\n    <span class=\"keyArt\"><svg viewBox=\"0 0 88 80\" aria-hidden=\"true\" focusable=\"false\">\n    \n  <path fill=\"var(--foot)\" d=\"M4 32Q4 19 18 18H70Q84 19 84 32L85 58Q85 71 71 74Q44 79 17 74Q3 71 3 58Z\"></path>\n  <path fill=\"var(--side)\" d=\"M4 25H84L85 54Q85 68 70 70Q44 75 18 70Q3 68 3 54Z\"></path>\n  <path fill=\"var(--rim)\" d=\"M4 26Q4 15 18 14Q44 10 70 14Q84 15 84 26V51Q84 63 71 66Q44 70 17 66Q4 63 4 51Z\"></path>\n  <path fill=\"var(--cap)\" d=\"M6 27Q6 17 19 16Q44 12 69 16Q82 17 82 27V49Q82 60 70 62Q44 66 18 62Q6 60 6 49Z\"></path>\n  <path fill=\"#fff\" opacity=\".25\" d=\"M7 41V27Q7 17 19 16Q44 12 69 16Q80 17 81 25Q44 22 7 41Z\"></path>\n  <path fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".65\" d=\"M10 28Q10 20 19 20l9-1\"></path>\n  <path fill=\"#fff\" opacity=\".32\" d=\"M8 64l4 2v6l-4-2Zm68 2 4-2v6l-4 2Z\"></path>\n  <ellipse cx=\"44\" cy=\"55\" rx=\"25\" ry=\"5.5\" fill=\"var(--shade)\" opacity=\".24\"></ellipse>\n  <g class=\"indicator\"><rect x=\"33\" y=\"65\" rx=\"3\" width=\"22\" height=\"6\" fill=\"#094c46\"></rect>\n  <rect x=\"35\" y=\"65\" rx=\"2\" width=\"18\" height=\"4\" fill=\"#ffcf48\"></rect><path stroke=\"#fff3a4\" stroke-linecap=\"round\" d=\"M38 66h11\"></path></g><g class=\"miniTool\">\n  <path fill=\"#974c27\" d=\"M13 14 30 4 48 13V34L31 44 13 34Z\"></path>\n  <path fill=\"#f09c43\" d=\"M13 13 31 22V41L13 32Z\"></path><path fill=\"#ffdb82\" d=\"M13 13 30 3 48 12 31 22Z\"></path>\n  <path fill=\"none\" d=\"M17 18v11l10 6V23Z\" stroke=\"#bd682e\" stroke-width=\"2\"></path>\n  <path fill=\"#0d574e\" d=\"M55 6h12v23h10L61 46 45 29h10Z\"></path>\n  <path fill=\"#22ae92\" d=\"M55 3h12v22h10L61 41 45 25h10Z\"></path>\n  <path fill=\"#83e4bb\" d=\"M55 3h5v26h-9l-6-4h10Z\"></path>\n  <rect x=\"15\" y=\"48\" width=\"59\" height=\"6\" rx=\"3\" fill=\"#176a66\"></rect></g>\n  </svg></span><b class=\"multiplier\"> ×1</b>\n  </button><button id=\"speed\" class=\"gameKey\" aria-label=\"速度 ×1\">\n    <span class=\"keyArt\"><svg viewBox=\"0 0 88 80\" aria-hidden=\"true\" focusable=\"false\">\n    \n  <path fill=\"var(--foot)\" d=\"M4 32Q4 19 18 18H70Q84 19 84 32L85 58Q85 71 71 74Q44 79 17 74Q3 71 3 58Z\"></path>\n  <path fill=\"var(--side)\" d=\"M4 25H84L85 54Q85 68 70 70Q44 75 18 70Q3 68 3 54Z\"></path>\n  <path fill=\"var(--rim)\" d=\"M4 26Q4 15 18 14Q44 10 70 14Q84 15 84 26V51Q84 63 71 66Q44 70 17 66Q4 63 4 51Z\"></path>\n  <path fill=\"var(--cap)\" d=\"M6 27Q6 17 19 16Q44 12 69 16Q82 17 82 27V49Q82 60 70 62Q44 66 18",
+    "scoreHtml": "<div class=\"tally\"><i class=\"piece\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\">\n    <path fill=\"#943f23\" d=\"M4 43 35 33 60 42v11L27 61 4 54Z\"></path>\n    <path fill=\"#f57c38\" d=\"m4 42 22 4 34-5v10l-34 7-22-7Z\"></path>\n    <path fill=\"#ffc274\" d=\"M4 42 33 32 60 41 26 48Z\"></path>\n    <path fill=\"#bb4820\" d=\"m26 48 34-7v10l-34 7Z\"></path>\n    <g transform=\"rotate(-40 30 28)\">\n      <rect x=\"25\" y=\"10\" width=\"12\" height=\"51\" rx=\"4\" fill=\"#854322\"></rect>\n      <rect x=\"26\" y=\"15\" width=\"8\" height=\"43\" rx=\"3\" fill=\"#ffbc4c\"></rect>\n      <rect x=\"8\" y=\"9\" width=\"46\" height=\"24\" rx=\"3\" fill=\"#243d49\"></rect>\n      <path fill=\"#608d96\" d=\"M10 9h42v16H10Z\"></path>\n      <path fill=\"#d5eee9\" d=\"M8 8h9v23H8Zm37 0h9v23h-9Z\"></path>\n      <path fill=\"#85a8ac\" d=\"M8 25h9v6H8Zm37 0h9v6h-9Z\"></path>\n    </g>\n    <path fill=\"#ffdb47\" d=\"m43 32 7-15 6 5Zm5 2 12-6 2 6Z\"></path></svg></i><span class=\"hudLabel\">已拆除</span><strong>0</strong></div><small><span class=\"hudLabel\">破坏率 </span><span class=\"damageMeter\" aria-hidden=\"true\"><span style=\"width:0\"></span></span>0%</small>",
+    "comboHtml": "\n    <div class=\"powerCells\" aria-hidden=\"true\"><u></u><u></u><u></u></div>\n    <strong hidden=\"\">0 连破</strong><b>连破 3 件 · 一锤砸一片</b><span><i style=\"transform: scaleX(0);\"></i></span>\n  ",
+    "comboOuter": "<div id=\"combo\" data-charge=\"0\">\n    <div class=\"powerCells\" aria-hidden=\"true\"><u></u><u></u><u></u></div>\n    <strong hidden=\"\">0 连破</strong><b>连破 3 件 · 一锤砸一片</b><span><i style=\"transform: scaleX(0);\"></i></span>\n  </div>",
+    "#mission": [
+      {
+        "x": 9,
+        "y": 11,
+        "w": 206.7,
+        "h": 130.3,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "16px",
+        "pad": "0px 9px 9px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "实验室\n×1\n×1"
+      }
+    ],
+    "#level": [
+      {
+        "x": 9,
+        "y": 11,
+        "w": 206.7,
+        "h": 41,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "15px 15px 10px 10px",
+        "pad": "0px 8px 0px 0px",
+        "gap": "6px",
+        "margin": "0px -9px 9px",
+        "text": "实验室"
+      }
+    ],
+    "#level .place": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 45,
+        "h": 18,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "0px",
+        "margin": "0px",
+        "text": "实验室"
+      }
+    ],
+    "#tag": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 0,
+        "h": 0,
+        "hidden": false,
+        "display": "block",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(255, 225, 138)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#title": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 45,
+        "h": 18,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "850",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "实验室"
+      }
+    ],
+    "#level i:last-child": [
+      {
+        "x": 187.7,
+        "y": 22.3,
+        "w": 20,
+        "h": 18.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(136, 72, 31)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "36%",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px 0px 0px 83.6875px",
+        "text": ""
+      }
+    ],
+    "#goals": [
+      {
+        "x": 18,
+        "y": 61,
+        "w": 188.7,
+        "h": 47.3,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4px 10px",
+        "margin": "0px",
+        "text": "×1\n×1"
+      }
+    ],
+    "#goals button": [
+      {
+        "x": 55.3,
+        "y": 61,
+        "w": 52,
+        "h": 47.3,
+        "hidden": false,
+        "display": "grid",
+        "fs": "11px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "26%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": "×1"
+      },
+      {
+        "x": 117.3,
+        "y": 61,
+        "w": 52,
+        "h": 47.3,
+        "hidden": false,
+        "display": "grid",
+        "fs": "11px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "26%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": "×1"
+      }
+    ],
+    "#combo": [
+      {
+        "x": 18,
+        "y": 115.3,
+        "w": 188.7,
+        "h": 17,
+        "hidden": false,
+        "display": "flex",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4px",
+        "margin": "7px 0px 0px",
+        "text": ""
+      }
+    ],
+    "#combo .powerCells": [
+      {
+        "x": 32,
+        "y": 119.3,
+        "w": 153.7,
+        "h": 9,
+        "hidden": false,
+        "display": "flex",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "3px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#combo strong": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "11.2px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px 0px 0px 4px",
+        "text": "0 连破"
+      }
+    ],
+    "#combo b": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "650",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "连破 3 件 · 一锤砸一片"
+      }
+    ],
+    "#combo span": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgb(235, 214, 176)",
+        "radius": "9px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#stability": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(17, 100, 78)",
+        "bg": "rgb(226, 244, 232)",
+        "radius": "12px",
+        "pad": "6px 10px",
+        "gap": "7px",
+        "margin": "5px 0px 0px",
+        "text": ""
+      }
+    ],
+    "#points": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 59.1,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "已拆除\n0\n破坏率\n0%"
+      }
+    ],
+    "#score": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 59.1,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "16px",
+        "pad": "0px 0px 5px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "已拆除\n0\n破坏率\n0%"
+      }
+    ],
+    "#score .tally": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 32,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "15px 15px 9px 9px",
+        "pad": "0px 8px 0px 0px",
+        "gap": "6px",
+        "margin": "0px 0px 6px",
+        "text": "已拆除\n0"
+      }
+    ],
+    "#score small": [
+      {
+        "x": 293,
+        "y": 98,
+        "w": 80,
+        "h": 16.1,
+        "hidden": false,
+        "display": "flex",
+        "fs": "13px",
+        "fw": "800",
+        "color": "rgb(117, 83, 49)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "5px",
+        "margin": "0px 8px",
+        "text": "破坏率\n0%"
+      }
+    ],
+    "#pause": [
+      {
+        "x": 344,
+        "y": 11,
+        "w": 37,
+        "h": 36,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#cameraBar": [
+      {
+        "x": 141.8,
+        "y": 780.5,
+        "w": 106.5,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "2px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#overview": [
+      {
+        "x": 141.8,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#follow": [
+      {
+        "x": 196,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "footer": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 372,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "footer .actions": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 108.8,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4.29px",
+        "margin": "0px",
+        "text": ""
+      },
+      {
+        "x": 272.2,
+        "y": 780.5,
+        "w": 108.8,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4.29px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#undo": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#restart": [
+      {
+        "x": 65.5,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#view": [
+      {
+        "x": 272.2,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#finish": [
+      {
+        "x": 328.8,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "13.065px",
+        "fw": "660",
+        "color": "rgb(147, 143, 132)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "4px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#mega": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#prompt": [
+      {
+        "x": 155.2,
+        "y": 346.9,
+        "w": 78.2,
+        "h": 28,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "楼板　1 / 2"
+      }
+    ],
+    "#plus": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "24px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ]
+  },
+  "afterStrike": {
+    "bodyClass": "",
+    "screen": "play",
+    "missionHtml": "\n  <button id=\"level\" title=\"切换建筑\">\n    <i class=\"piece\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\">\n    <g transform=\"rotate(-9 32 34)\" stroke-linejoin=\"round\">\n      <path fill=\"#ab5c2c\" stroke=\"#ab5c2c\" stroke-width=\"4\" d=\"M5 26 22 19 40 26 58 19V53L40 60 22 54 5 60Z\"></path>\n      <path fill=\"#fff0b1\" stroke=\"#fff2bf\" stroke-width=\"4\" d=\"M5 23 22 16 40 23 58 16V49L40 56 22 50 5 56Z\"></path>\n      <path fill=\"#91ce8a\" d=\"M6 24 22 18V48L6 54Zm34 1 17-7v30l-17 6Z\"></path>\n      <path fill=\"#dbb868\" d=\"M22 18 40 25V54L22 48Z\"></path>\n      <path fill=\"#ffdc7b\" d=\"m22 18 18 7v29l-18-6Z\" opacity=\".64\"></path>\n      <path fill=\"none\" stroke=\"#fffbce\" stroke-width=\"5\" d=\"m5 31 17 2 18 13 17-15M14 33l-4 20m32-10 12 6\"></path>\n      <path fill=\"#4bb2bd\" d=\"M5 46 22 39 40 49V54L22 44 5 52Z\"></path>\n    </g>\n    <ellipse cx=\"33\" cy=\"42\" rx=\"10\" ry=\"3.5\" fill=\"#824627\" opacity=\".47\"></ellipse>\n    <path fill=\"#97321c\" d=\"M33 44Q16 28 16 18a17 17 0 1 1 34 0q0 10-17 26\"></path>\n    <path fill=\"#f7592d\" d=\"M32 40Q16 26 16 17a16 16 0 1 1 32 0q0 9-16 23\"></path>\n    <path fill=\"none\" stroke=\"#ffab5e\" stroke-width=\"3.5\" stroke-linecap=\"round\" d=\"M20 14Q23 5 33 5\"></path>\n    <circle cx=\"32\" cy=\"18\" r=\"7.8\" fill=\"#be401e\"></circle><circle cx=\"32\" cy=\"16\" r=\"7\" fill=\"#fff8ce\"></circle></svg></i>\n    <span class=\"place\"><span id=\"tag\"></span><strong id=\"title\">实验室</strong></span>\n    <i><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9l7 7 7-7\"></path></svg></i>\n  </button>\n  <div id=\"goals\"><button id=\"gravity\" class=\"gameKey\" aria-label=\"重力 ×1\">\n    <span class=\"keyArt\"><svg viewBox=\"0 0 88 80\" aria-hidden=\"true\" focusable=\"false\">\n    \n  <path fill=\"var(--foot)\" d=\"M4 32Q4 19 18 18H70Q84 19 84 32L85 58Q85 71 71 74Q44 79 17 74Q3 71 3 58Z\"></path>\n  <path fill=\"var(--side)\" d=\"M4 25H84L85 54Q85 68 70 70Q44 75 18 70Q3 68 3 54Z\"></path>\n  <path fill=\"var(--rim)\" d=\"M4 26Q4 15 18 14Q44 10 70 14Q84 15 84 26V51Q84 63 71 66Q44 70 17 66Q4 63 4 51Z\"></path>\n  <path fill=\"var(--cap)\" d=\"M6 27Q6 17 19 16Q44 12 69 16Q82 17 82 27V49Q82 60 70 62Q44 66 18 62Q6 60 6 49Z\"></path>\n  <path fill=\"#fff\" opacity=\".25\" d=\"M7 41V27Q7 17 19 16Q44 12 69 16Q80 17 81 25Q44 22 7 41Z\"></path>\n  <path fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".65\" d=\"M10 28Q10 20 19 20l9-1\"></path>\n  <path fill=\"#fff\" opacity=\".32\" d=\"M8 64l4 2v6l-4-2Zm68 2 4-2v6l-4 2Z\"></path>\n  <ellipse cx=\"44\" cy=\"55\" rx=\"25\" ry=\"5.5\" fill=\"var(--shade)\" opacity=\".24\"></ellipse>\n  <g class=\"indicator\"><rect x=\"33\" y=\"65\" rx=\"3\" width=\"22\" height=\"6\" fill=\"#094c46\"></rect>\n  <rect x=\"35\" y=\"65\" rx=\"2\" width=\"18\" height=\"4\" fill=\"#ffcf48\"></rect><path stroke=\"#fff3a4\" stroke-linecap=\"round\" d=\"M38 66h11\"></path></g><g class=\"miniTool\">\n  <path fill=\"#974c27\" d=\"M13 14 30 4 48 13V34L31 44 13 34Z\"></path>\n  <path fill=\"#f09c43\" d=\"M13 13 31 22V41L13 32Z\"></path><path fill=\"#ffdb82\" d=\"M13 13 30 3 48 12 31 22Z\"></path>\n  <path fill=\"none\" d=\"M17 18v11l10 6V23Z\" stroke=\"#bd682e\" stroke-width=\"2\"></path>\n  <path fill=\"#0d574e\" d=\"M55 6h12v23h10L61 46 45 29h10Z\"></path>\n  <path fill=\"#22ae92\" d=\"M55 3h12v22h10L61 41 45 25h10Z\"></path>\n  <path fill=\"#83e4bb\" d=\"M55 3h5v26h-9l-6-4h10Z\"></path>\n  <rect x=\"15\" y=\"48\" width=\"59\" height=\"6\" rx=\"3\" fill=\"#176a66\"></rect></g>\n  </svg></span><b class=\"multiplier\"> ×1</b>\n  </button><button id=\"speed\" class=\"gameKey\" aria-label=\"速度 ×1\">\n    <span class=\"keyArt\"><svg viewBox=\"0 0 88 80\" aria-hidden=\"true\" focusable=\"false\">\n    \n  <path fill=\"var(--foot)\" d=\"M4 32Q4 19 18 18H70Q84 19 84 32L85 58Q85 71 71 74Q44 79 17 74Q3 71 3 58Z\"></path>\n  <path fill=\"var(--side)\" d=\"M4 25H84L85 54Q85 68 70 70Q44 75 18 70Q3 68 3 54Z\"></path>\n  <path fill=\"var(--rim)\" d=\"M4 26Q4 15 18 14Q44 10 70 14Q84 15 84 26V51Q84 63 71 66Q44 70 17 66Q4 63 4 51Z\"></path>\n  <path fill=\"var(--cap)\" d=\"M6 27Q6 17 19 16Q44 12 69 16Q82 17 82 27V49Q82 60 70 62Q44 66 18",
+    "scoreHtml": "<div class=\"tally\"><i class=\"piece\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\">\n    <path fill=\"#943f23\" d=\"M4 43 35 33 60 42v11L27 61 4 54Z\"></path>\n    <path fill=\"#f57c38\" d=\"m4 42 22 4 34-5v10l-34 7-22-7Z\"></path>\n    <path fill=\"#ffc274\" d=\"M4 42 33 32 60 41 26 48Z\"></path>\n    <path fill=\"#bb4820\" d=\"m26 48 34-7v10l-34 7Z\"></path>\n    <g transform=\"rotate(-40 30 28)\">\n      <rect x=\"25\" y=\"10\" width=\"12\" height=\"51\" rx=\"4\" fill=\"#854322\"></rect>\n      <rect x=\"26\" y=\"15\" width=\"8\" height=\"43\" rx=\"3\" fill=\"#ffbc4c\"></rect>\n      <rect x=\"8\" y=\"9\" width=\"46\" height=\"24\" rx=\"3\" fill=\"#243d49\"></rect>\n      <path fill=\"#608d96\" d=\"M10 9h42v16H10Z\"></path>\n      <path fill=\"#d5eee9\" d=\"M8 8h9v23H8Zm37 0h9v23h-9Z\"></path>\n      <path fill=\"#85a8ac\" d=\"M8 25h9v6H8Zm37 0h9v6h-9Z\"></path>\n    </g>\n    <path fill=\"#ffdb47\" d=\"m43 32 7-15 6 5Zm5 2 12-6 2 6Z\"></path></svg></i><span class=\"hudLabel\">已拆除</span><strong>0</strong></div><small><span class=\"hudLabel\">破坏率 </span><span class=\"damageMeter\" aria-hidden=\"true\"><span style=\"width:0\"></span></span>0%</small>",
+    "comboHtml": "\n    <div class=\"powerCells\" aria-hidden=\"true\"><u></u><u></u><u></u></div>\n    <strong hidden=\"\">0 连破</strong><b>连破 3 件 · 一锤砸一片</b><span><i style=\"transform: scaleX(0);\"></i></span>\n  ",
+    "comboOuter": "<div id=\"combo\" data-charge=\"0\">\n    <div class=\"powerCells\" aria-hidden=\"true\"><u></u><u></u><u></u></div>\n    <strong hidden=\"\">0 连破</strong><b>连破 3 件 · 一锤砸一片</b><span><i style=\"transform: scaleX(0);\"></i></span>\n  </div>",
+    "#mission": [
+      {
+        "x": 9,
+        "y": 11,
+        "w": 206.7,
+        "h": 130.3,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "16px",
+        "pad": "0px 9px 9px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "实验室\n×1\n×1"
+      }
+    ],
+    "#level": [
+      {
+        "x": 9,
+        "y": 11,
+        "w": 206.7,
+        "h": 41,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "15px 15px 10px 10px",
+        "pad": "0px 8px 0px 0px",
+        "gap": "6px",
+        "margin": "0px -9px 9px",
+        "text": "实验室"
+      }
+    ],
+    "#level .place": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 45,
+        "h": 18,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "0px",
+        "margin": "0px",
+        "text": "实验室"
+      }
+    ],
+    "#tag": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 0,
+        "h": 0,
+        "hidden": false,
+        "display": "block",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(255, 225, 138)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#title": [
+      {
+        "x": 53,
+        "y": 22.5,
+        "w": 45,
+        "h": 18,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "850",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "实验室"
+      }
+    ],
+    "#level i:last-child": [
+      {
+        "x": 187.7,
+        "y": 22.3,
+        "w": 20,
+        "h": 18.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(136, 72, 31)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "36%",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px 0px 0px 83.6875px",
+        "text": ""
+      }
+    ],
+    "#goals": [
+      {
+        "x": 18,
+        "y": 61,
+        "w": 188.7,
+        "h": 47.3,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4px 10px",
+        "margin": "0px",
+        "text": "×1\n×1"
+      }
+    ],
+    "#goals button": [
+      {
+        "x": 55.3,
+        "y": 61,
+        "w": 52,
+        "h": 47.3,
+        "hidden": false,
+        "display": "grid",
+        "fs": "11px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "26%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": "×1"
+      },
+      {
+        "x": 117.3,
+        "y": 61,
+        "w": 52,
+        "h": 47.3,
+        "hidden": false,
+        "display": "grid",
+        "fs": "11px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "26%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": "×1"
+      }
+    ],
+    "#combo": [
+      {
+        "x": 18,
+        "y": 115.3,
+        "w": 188.7,
+        "h": 17,
+        "hidden": false,
+        "display": "flex",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4px",
+        "margin": "7px 0px 0px",
+        "text": ""
+      }
+    ],
+    "#combo .powerCells": [
+      {
+        "x": 32,
+        "y": 119.3,
+        "w": 153.7,
+        "h": 9,
+        "hidden": false,
+        "display": "flex",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "3px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#combo strong": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "11.2px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px 0px 0px 4px",
+        "text": "0 连破"
+      }
+    ],
+    "#combo b": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "650",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "连破 3 件 · 一锤砸一片"
+      }
+    ],
+    "#combo span": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgb(235, 214, 176)",
+        "radius": "9px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#stability": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "10px",
+        "fw": "800",
+        "color": "rgb(17, 100, 78)",
+        "bg": "rgb(226, 244, 232)",
+        "radius": "12px",
+        "pad": "6px 10px",
+        "gap": "7px",
+        "margin": "5px 0px 0px",
+        "text": ""
+      }
+    ],
+    "#points": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 59.1,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "已拆除\n0\n破坏率\n0%"
+      }
+    ],
+    "#score": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 59.1,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "16px",
+        "pad": "0px 0px 5px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "已拆除\n0\n破坏率\n0%"
+      }
+    ],
+    "#score .tally": [
+      {
+        "x": 285,
+        "y": 60,
+        "w": 96,
+        "h": 32,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(255, 251, 228)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "15px 15px 9px 9px",
+        "pad": "0px 8px 0px 0px",
+        "gap": "6px",
+        "margin": "0px 0px 6px",
+        "text": "已拆除\n0"
+      }
+    ],
+    "#score small": [
+      {
+        "x": 293,
+        "y": 98,
+        "w": 80,
+        "h": 16.1,
+        "hidden": false,
+        "display": "flex",
+        "fs": "13px",
+        "fw": "800",
+        "color": "rgb(117, 83, 49)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "5px",
+        "margin": "0px 8px",
+        "text": "破坏率\n0%"
+      }
+    ],
+    "#pause": [
+      {
+        "x": 344,
+        "y": 11,
+        "w": 37,
+        "h": 36,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#cameraBar": [
+      {
+        "x": 141.8,
+        "y": 780.5,
+        "w": 106.5,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "2px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#overview": [
+      {
+        "x": 141.8,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#follow": [
+      {
+        "x": 196,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "footer": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 372,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "footer .actions": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 108.8,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4.29px",
+        "margin": "0px",
+        "text": ""
+      },
+      {
+        "x": 272.2,
+        "y": 780.5,
+        "w": 108.8,
+        "h": 47.5,
+        "hidden": false,
+        "display": "flex",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "4.29px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#undo": [
+      {
+        "x": 9,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#restart": [
+      {
+        "x": 65.5,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#view": [
+      {
+        "x": 272.2,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#finish": [
+      {
+        "x": 328.8,
+        "y": 780.5,
+        "w": 52.3,
+        "h": 47.5,
+        "hidden": false,
+        "display": "grid",
+        "fs": "13.065px",
+        "fw": "660",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "4px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#mega": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "15px",
+        "fw": "660",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "27%",
+        "pad": "0px",
+        "gap": "7px",
+        "margin": "0px",
+        "text": ""
+      }
+    ],
+    "#prompt": [
+      {
+        "x": 155.4,
+        "y": 373.8,
+        "w": 78.2,
+        "h": 28,
+        "hidden": false,
+        "display": "block",
+        "fs": "15px",
+        "fw": "560",
+        "color": "rgb(35, 54, 61)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": "楼板　1 / 2"
+      }
+    ],
+    "#plus": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "hidden": true,
+        "display": "none",
+        "fs": "24px",
+        "fw": "800",
+        "color": "rgb(16, 126, 112)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "pad": "0px",
+        "gap": "normal",
+        "margin": "0px",
+        "text": ""
+      }
+    ]
+  }
+}

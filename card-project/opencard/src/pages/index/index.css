@@ -1,0 +1,328 @@
+.widget-root.baochai-widget-root {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f6f0de;
+  border: 1px solid #e2d8bf;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.baochai-widget-body.widget-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  width: 100%;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-stage {
+  position: relative;
+  box-sizing: border-box;
+  flex: 1 1 0;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 46% 36%, #fffdf4 0%, #f7f1e2 68%, #efe6d3 100%);
+}
+
+.card-scenery {
+  position: absolute;
+  left: 0;
+  top: 8%;
+  width: 100%;
+  height: 68%;
+  opacity: 0.46;
+}
+
+.card-fade-top {
+  position: absolute;
+  left: 0;
+  top: 7.5%;
+  width: 100%;
+  height: 14%;
+  background: linear-gradient(180deg, #faf5e7, rgba(250, 245, 231, 0));
+}
+
+.card-fade-bottom {
+  position: absolute;
+  left: 0;
+  top: 62%;
+  width: 100%;
+  height: 15%;
+  background: linear-gradient(180deg, rgba(247, 241, 226, 0), #f7f1e2);
+}
+
+.card-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.card-hud-overlay {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.card-hud-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.card-level-pill {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 9px 0 4px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #fffdf6, #fff2d8);
+  border: 1px solid #e6cfa3;
+  box-shadow: 0 2px #d09e65;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.card-level-badge {
+  background: linear-gradient(180deg, #279d89, #12786f);
+  color: #fffbe8;
+  font-size: 10px;
+  line-height: 14px;
+  font-weight: 800;
+  padding: 2px 5px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.card-level-name {
+  color: #1c3532;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.card-score-pill {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+  padding: 0 8px 0 4px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #fffdf4, #fff2d6);
+  border: 1px solid #e7cfa0;
+  box-shadow: 0 2px #d09e65;
+  flex-shrink: 0;
+}
+
+.card-score-text {
+  color: #4a3118;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.card-goal-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-goal-chip {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 7px 0 5px;
+  border-radius: 8px;
+  background: rgba(255, 252, 240, 0.92);
+  border: 1px solid #e8d2a6;
+}
+
+.card-goal-done {
+  background: #d7f5e8;
+  border-color: #2aa381;
+}
+
+.card-goal-text {
+  color: #2f433f;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.card-goal-text-done {
+  color: #0d684f;
+}
+
+.card-prompt {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  padding: 3px 8px;
+  border-radius: 9px;
+  background: #fffcf4;
+  box-shadow: 0 2px 6px rgba(45, 34, 20, 0.16);
+}
+
+.card-prompt-text {
+  color: #1c3532;
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.card-pill {
+  position: absolute;
+  height: 12px;
+  border-radius: 6px;
+  background: #213138;
+}
+
+.card-pill-seg {
+  position: absolute;
+  top: 3px;
+  width: 21px;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.card-plus {
+  position: absolute;
+  transform: translate(-50%, -100%);
+}
+
+.card-plus-text {
+  color: #0f7d6e;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 900;
+}
+
+.card-tip {
+  position: absolute;
+  left: 50%;
+  bottom: 7px;
+  transform: translate(-50%, 0);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.card-tip-normal {
+  background: rgba(20, 74, 67, 0.82);
+}
+
+.card-tip-danger {
+  background: rgba(196, 56, 38, 0.92);
+}
+
+.card-tip-done {
+  background: rgba(18, 133, 108, 0.94);
+}
+
+.card-tip-text {
+  color: #fffbe8;
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.card-error-layer {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(14, 92, 82, 0.94);
+}
+
+.card-error-text {
+  color: #fff8e8;
+  font-size: 13px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.card-bottom-bar {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex: 0 0 auto;
+  width: 100%;
+  height: 46px;
+  padding: 5px 10px 6px 10px;
+  background: #f6f0de;
+  border-top: 1px solid #ebe3cf;
+}
+
+.card-btn {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  border-radius: 10px;
+  padding: 0 14px;
+}
+
+.card-btn-secondary {
+  flex: 0 0 auto;
+  background: #ece4cf;
+  border: 1px solid #d9ceb2;
+}
+
+.card-btn-secondary-text {
+  color: #1d3533;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.card-btn-primary {
+  flex: 1 1 0;
+  max-width: 62%;
+  background: linear-gradient(180deg, #ffa43b, #f05f22);
+  box-shadow: 0 2px #b04114;
+}
+
+.card-btn-primary-text {
+  color: #fffde8;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 800;
+  white-space: nowrap;
+}
